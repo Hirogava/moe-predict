@@ -1,6 +1,6 @@
 ![moe-predict · A predicted expert moves from RAM into a free VRAM slot](docs/memory.svg)
 
-[По-русски](README.ru.md) · [Research review](research/literature.md) · [Architecture](docs/architecture.md) · [Roadmap](ROADMAP.md)
+[На-русском](README.ru.md) · [Research review](research/literature.md) · [Architecture](docs/architecture.md) · [Roadmap](ROADMAP.md)
 
 # moe-predict
 
