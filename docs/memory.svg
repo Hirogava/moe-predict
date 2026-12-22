@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="238" viewBox="0 0 1152 238" role="img" aria-labelledby="name desc">
+<title id="name">moe-predict</title>
+<desc id="desc">The eight example experts on SSD shrink to five cached in RAM and three in VRAM. A dashed slot shows a predicted transfer.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#324657"/></pattern>
+  <linearGradient id="line"><stop stop-color="#57e5d6"/><stop offset="1" stop-color="#b497ff"/></linearGradient>
+</defs>
+<rect width="1152" height="238" rx="18" fill="#0b121e"/>
+<rect width="1152" height="238" rx="18" fill="url(#grid)" opacity=".55"/>
+<path d="M43 58h70" stroke="url(#line)" stroke-width="5"/>
+<g font-family="Consolas, DejaVu Sans Mono, monospace">
+  <text x="42" y="134" font-size="57" font-weight="bold" letter-spacing="-2" fill="#f3f6fe">moe<tspan fill="#57e5d6">-</tspan>predict</text>
+  <text x="45" y="184" font-size="19" letter-spacing="3" fill="#9ab4c9">EXPERT PREFETCHING</text>
+  <g font-size="21" font-weight="bold" text-anchor="middle" fill="#dbeaf8">
+    <text x="570" y="78">SSD</text><text x="795" y="78">RAM</text><text x="1020" y="78">VRAM</text>
+  </g>
+</g>
+<g stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M654 133h55m-9 -9 9 9-9 9" stroke="#57e5d6"/>
+  <path d="M879 133h55" stroke-dasharray="5 6" stroke="#b497ff"/>
+  <path d="M925 124l9 9-9 9" stroke="#b497ff"/>
+</g>
+<rect x="510" y="103" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="542" y="103" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="574" y="103" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="606" y="103" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="510" y="137" width="24" height="25" rx="4" fill="#b497ff" fill-opacity="1"/>
+<rect x="542" y="137" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="574" y="137" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="606" y="137" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="735" y="103" width="24" height="25" rx="4" fill="#274054" fill-opacity="0.6"/>
+<rect x="767" y="103" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="799" y="103" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="831" y="103" width="24" height="25" rx="4" fill="#274054" fill-opacity="0.6"/>
+<rect x="735" y="137" width="24" height="25" rx="4" fill="#b497ff" fill-opacity="1"/>
+<rect x="767" y="137" width="24" height="25" rx="4" fill="#274054" fill-opacity="0.6"/>
+<rect x="799" y="137" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="831" y="137" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="960" y="103" width="24" height="25" rx="4" fill="#274054" fill-opacity="0.6"/>
+<rect x="992" y="103" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="1024" y="103" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="1056" y="103" width="24" height="25" rx="4" fill="#274054" fill-opacity="0.6"/>
+<rect x="960" y="137" width="24" height="25" rx="4" fill="#b497ff" fill-opacity="0.12" stroke="#b497ff" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="992" y="137" width="24" height="25" rx="4" fill="#274054" fill-opacity="0.6"/>
+<rect x="1024" y="137" width="24" height="25" rx="4" fill="#57e5d6" fill-opacity="1"/>
+<rect x="1056" y="137" width="24" height="25" rx="4" fill="#274054" fill-opacity="0.6"/>
+</svg>
