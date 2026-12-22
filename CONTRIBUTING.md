@@ -1,8 +1,8 @@
 # Contributing to the study
 
-[Home](README.md) · [Sources](research/sources.csv) · [Questions](research/questions.md)
+[Home](README.md) · [На русском](CONTRIBUTING.ru.md) · [Sources](research/sources.csv) · [Questions](research/questions.md)
 
-**Useful now** — send a source, a correction or a missing baseline through [GitHub Issues](https://github.com/Hirogava/moe-predict/issues). Include the exact paper version or code commit, the relevant figure or section and the hypothesis it affects. English and Russian are both welcome.
+You can now send a source, a correction or a missing baseline through [GitHub Issues](https://github.com/Hirogava/moe-predict/issues). Include the exact paper version or code commit, the relevant figure or section and the hypothesis it affects. English and Russian are both welcome.
 
 **Hardware reports** will open once the benchmark format is versioned. The intended process is voluntary. Generate a local JSON report, inspect it, and attach it manually to a benchmark issue if you want to share it. The project does not collect automatic telemetry.
 

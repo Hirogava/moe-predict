@@ -1,6 +1,10 @@
 # Six hypotheses for local MoE inference
 
-[Home](../README.md) · [Architecture](../docs/architecture.md) · [Evidence](literature.md)
+[Home](../README.md) · [На русском](questions.ru.md) · [Architecture](../docs/architecture.md) · [Evidence](literature.md)
+
+**Working title**
+
+Evaluating hardware-calibrated predictive memory management for local MoE inference under memory constraints
 
 Working hypotheses for a single GPU and one sequence. These are proposed tests. No hypothesis has been confirmed by this project.
 

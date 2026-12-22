@@ -10,7 +10,7 @@ Link the paper version, documentation or code commit. Point to a specific figure
 
 ### Relevance
 
-Which of H1–H6 does this affect? What would change in the comparison?
+Which of H1 through H6 does this affect? What would change in the comparison?
 
 ### Conditions
 

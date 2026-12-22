@@ -1,6 +1,6 @@
 # How an expert request would move through the system
 
-[Home](../README.md) · [Hypotheses](../research/questions.md) · [Prior work](../research/literature.md)
+[Home](../README.md) · [На русском](architecture.ru.md) · [Hypotheses](../research/questions.md) · [Prior work](../research/literature.md)
 
 Proposed design for one sequence and one GPU. The modules below describe responsibilities. No runtime is shipped yet.
 

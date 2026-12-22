@@ -37,7 +37,7 @@ The first result compares systems, the second toggles one predictor, and the thi
 | --- | --- | --- |
 | [FlashMoE](https://arxiv.org/abs/2601.17063v2) | Learned replacement combining recency and frequency to reduce reads. | Keep replacement policy fixed when switching early reads on. |
 | [SSD-LLaMA](https://arxiv.org/abs/2609.18110v1) | SSD, host and GPU tiers with hybrid execution of all selected experts. | Record physical read volume and CPU usage. Several mechanisms contribute to overall speed. |
-| [Tideway](https://arxiv.org/abs/2611.14848v1) · [src](https://github.com/Afterglow231/Tideway) | Phase-aware joint management of RAM and VRAM on an RTX 5090 with 16–128 GiB host budgets. | Separate prefill and decode, cold and warm caches. |
+| [Tideway](https://arxiv.org/abs/2611.14848v1) · [src](https://github.com/Afterglow231/Tideway) | Phase-aware joint management of RAM and VRAM on an RTX 5090 with 16 to 128 GiB host budgets. | Separate prefill and decode, cold and warm caches. |
 | [APRO-MoE](https://arxiv.org/abs/2612.16084v1) | A low-precision base remains in memory and refinements come from storage. | Treat variable precision as a separate quality trade-off. |
 
 A file on disk may be served entirely from the OS page cache. Without physical reads during baseline decode, the run cannot establish the value of reading ahead from storage.

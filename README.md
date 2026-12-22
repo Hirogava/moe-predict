@@ -19,7 +19,7 @@ This project studies that trade-off on a single consumer GPU, one sequence at a 
 | **RAM → VRAM** · Host memory holds the remaining weights | Can we overlap copies with computation after paying for prediction, extra traffic and smaller caches? |
 | **SSD → RAM → VRAM** · Even combined memory falls short | Does starting the disk read earlier help when the GPU transfer can already be scheduled separately? |
 
-**Primary test platform** — Windows, NVIDIA RTX 3060 with 12 GB VRAM. Linux support is a portability goal. Neither platform has a released build.
+We plan to run the first tests on **Windows with an NVIDIA RTX 3060 (12 GB VRAM)**. Linux support is a portability goal. Neither platform has a released build.
 
 ## What the evidence says
 
