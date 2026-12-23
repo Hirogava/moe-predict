@@ -33,4 +33,4 @@ One early disk read does not commit the system to a GPU copy. An expert may be r
 - **moe-bench** owns local calibration and reproducible comparisons. A short profile may inform normal startup. Full comparisons and report export should be explicit user actions.
 - **moe-research** owns trace analysis, study protocols and aggregate results. Routing traces for prediction studies and hardware reports for calibration have different purposes and privacy constraints. A benchmark report should contain no prompt text or raw per-token routes.
 
-The first integration candidate is [llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/docs/moe-cache.md). Before choosing hooks, verify how a pinned build exposes routing decisions, asynchronous copies, cache misses and CPU execution. A command-line wrapper alone cannot establish that transfers overlap computation.
+The [E0-01 harness](../research/experiments/E0/E0-01/methodology.md) uses [llama.cpp](https://github.com/ggml-org/llama.cpp/tree/50f577f42b3af918376c551880d189300f94dacb) to record routes, misses and CUDA events. Direct placement into a working slot is the next question.

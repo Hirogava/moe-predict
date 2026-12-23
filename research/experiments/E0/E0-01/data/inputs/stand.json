@@ -1,0 +1,75 @@
+{
+  "engine": {
+    "source": "https://github.com/ggml-org/llama.cpp",
+    "commit": "50f577f42b3af918376c551880d189300f94dacb"
+  },
+  "model": {
+    "repository": "https://huggingface.co/allenai/OLMoE-1B-7B-0125-Instruct-GGUF",
+    "revision": "2ac1d27317927518c9ef7bd99f91f3f1e4ee288d",
+    "file": "OLMoE-1B-7B-0125-Instruct-Q4_K_M.gguf",
+    "expected_bytes": 4213512192,
+    "expected_sha256": "4ddc0e53159ed512b8dd67914a66e27bc618f694672ba43a9a0454eabd9c684f",
+    "arch": "olmoe",
+    "layers": 16,
+    "experts_per_layer": 64,
+    "top_k": 8,
+    "expert_weights_bytes": 3900702720,
+    "layout": [
+      {
+        "layers": [
+          0,
+          1,
+          4,
+          7,
+          10,
+          13,
+          14,
+          15
+        ],
+        "bytes_per_layer": 261095424,
+        "bytes_per_expert": 4079616
+      },
+      {
+        "layers": [
+          2,
+          3,
+          5,
+          6,
+          8,
+          9,
+          11,
+          12
+        ],
+        "bytes_per_layer": 226492416,
+        "bytes_per_expert": 3538944
+      }
+    ]
+  },
+  "pilot": {
+    "seed": 20261223,
+    "context": 2048,
+    "threads": 6,
+    "threads_batch": 6,
+    "ubatch": 32,
+    "batch": 32,
+    "parallel_sequences": 1,
+    "cache_mib": 1024,
+    "decode_tokens_per_call": 1,
+    "decode_calls": 160,
+    "excluded_calls": 32,
+    "assessed_calls": 128,
+    "prompts": 12,
+    "repeats": 4,
+    "arms": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "lookahead_layers": 1,
+    "max_extra_copies_per_layer": 1,
+    "main_contrast": "D vs B",
+    "reference_outside_budget": "R",
+    "main_runs_planned": 192
+  }
+}

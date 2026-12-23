@@ -1,0 +1,183 @@
+{
+  "checks": {
+    "P01": {
+      "hashes": 1,
+      "miss_counts": [
+        4817
+      ],
+      "transfer_bytes": [
+        18367414272
+      ]
+    },
+    "P02": {
+      "hashes": 1,
+      "miss_counts": [
+        7766
+      ],
+      "transfer_bytes": [
+        29714251776
+      ]
+    },
+    "P03": {
+      "hashes": 1,
+      "miss_counts": [
+        4851
+      ],
+      "transfer_bytes": [
+        18481790976
+      ]
+    },
+    "P04": {
+      "hashes": 1,
+      "miss_counts": [
+        4948
+      ],
+      "transfer_bytes": [
+        18930499584
+      ]
+    },
+    "P05": {
+      "hashes": 1,
+      "miss_counts": [
+        3983
+      ],
+      "transfer_bytes": [
+        15260762112
+      ]
+    },
+    "P06": {
+      "hashes": 1,
+      "miss_counts": [
+        4506
+      ],
+      "transfer_bytes": [
+        17257611264
+      ]
+    },
+    "P07": {
+      "hashes": 1,
+      "miss_counts": [
+        4902
+      ],
+      "transfer_bytes": [
+        18714181632
+      ]
+    },
+    "P08": {
+      "hashes": 1,
+      "miss_counts": [
+        6422
+      ],
+      "transfer_bytes": [
+        24618909696
+      ]
+    },
+    "P09": {
+      "hashes": 1,
+      "miss_counts": [
+        4873
+      ],
+      "transfer_bytes": [
+        18546130944
+      ]
+    },
+    "P10": {
+      "hashes": 1,
+      "miss_counts": [
+        6458
+      ],
+      "transfer_bytes": [
+        24746311680
+      ]
+    },
+    "P11": {
+      "hashes": 1,
+      "miss_counts": [
+        4959
+      ],
+      "transfer_bytes": [
+        18883461120
+      ]
+    },
+    "P12": {
+      "hashes": 1,
+      "miss_counts": [
+        7576
+      ],
+      "transfer_bytes": [
+        28946153472
+      ]
+    }
+  },
+  "totals": {
+    "B": {
+      "hit": 522188,
+      "miss": 264244,
+      "h2d": 1009869914112,
+      "early": 0,
+      "d2d": 0,
+      "ready": 0,
+      "consumed": 0,
+      "no_miss": 0,
+      "attempt": 0
+    },
+    "C": {
+      "hit": 522188,
+      "miss": 264244,
+      "h2d": 1009869914112,
+      "early": 0,
+      "d2d": 0,
+      "ready": 0,
+      "consumed": 0,
+      "no_miss": 0,
+      "attempt": 0
+    },
+    "D": {
+      "hit": 522188,
+      "miss": 264244,
+      "h2d": 700842835968,
+      "early": 309027078144,
+      "d2d": 309027078144,
+      "ready": 81600,
+      "consumed": 81600,
+      "no_miss": 10560,
+      "attempt": 81600
+    }
+  },
+  "telemetry": {
+    "degC": [
+      41.12,
+      53.72
+    ],
+    "smMHz": [
+      247.0,
+      1927.0
+    ],
+    "memMHz": [
+      405.0,
+      7301.0
+    ],
+    "gen": [
+      1.0,
+      4.0
+    ],
+    "width": [
+      16.0,
+      16.0
+    ],
+    "freeMiB": [
+      8894.0,
+      10633.0
+    ],
+    "powerW": [
+      16.65,
+      95.79
+    ],
+    "gpuPct": [
+      25.0,
+      100.0
+    ]
+  },
+  "samples": 87,
+  "active_link_samples": 86
+}

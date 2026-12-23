@@ -1,0 +1,13 @@
+{
+  "log": "pilot1.log",
+  "sha256": "4856db657f7e1e36891e74d91cd663cce4645b0162b20dcbdbc95d764d6f5c80",
+  "counts": {
+    "1017.19 MiB": 144,
+    "139 slots (": 384,
+    "populated 278/278": 192,
+    "E0 E0-01-": 192,
+    "pinned=1": 6912,
+    "look up and fill the cache within the graph": 96,
+    "1017.29 MiB": 48
+  }
+}

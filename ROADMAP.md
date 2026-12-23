@@ -4,9 +4,15 @@
 
 The milestones describe intended deliverables. Version ranges are provisional. A release requires measurements on its stated platforms.
 
+## Research releases
+
+[Stage E0](research/experiments/E0/README.md) has four studies with room for follow-ups. The first release [research-e0.1](research/experiments/E0/E0-01/README.md) includes results and the research harness. The next studies have planned tags `research-e0.2`, `research-e0.3` and `research-e0.4`. The synthesis will use `research-e0`.
+
+## Software milestones
+
 | Stage | Deliverable | Decision it supports |
 | --- | --- | --- |
-| Current | [Literature review](research/literature.md), [source index](research/sources.csv) and [design](docs/architecture.md) | Which existing systems and cache policies should serve as baselines? |
+| Foundations | [Literature review](research/literature.md), [source index](research/sources.csv) and [design](docs/architecture.md) | Which existing systems and cache policies should serve as baselines? |
 | v0.1-0.2 | Reproducible routing analysis and a Windows hardware profile | Which expert requests and transfer sizes matter for local decoding? |
 | v0.3-0.4 | Paired benchmark, versioned JSON export and voluntary GitHub reports | Can independent contributors repeat a comparison? |
 | v0.5-0.7 | RAM-to-VRAM prototype, simple and learned predictors, hardware calibration | Where does prefetching improve latency under a fixed memory budget? |

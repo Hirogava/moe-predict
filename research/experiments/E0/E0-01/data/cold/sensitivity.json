@@ -1,0 +1,41 @@
+{
+  "flagged": [
+    2,
+    3,
+    4,
+    7,
+    25,
+    33,
+    45
+  ],
+  "remaining_blocks": 41,
+  "remaining_prompts": 12,
+  "gain_exploratory_pct": 0.7692535124076213,
+  "read_ops": 0,
+  "faults": 204,
+  "affected_runs": 11,
+  "cold": true,
+  "process_start_to_ready_s": 3.899,
+  "medians": {
+    "A": {
+      "init_context_buffers_ms": 52.20115,
+      "prefill_to_logits_ms": 341.0735,
+      "controller_s": 2.0835
+    },
+    "B": {
+      "init_context_buffers_ms": 49.454,
+      "prefill_to_logits_ms": 351.202,
+      "controller_s": 2.214
+    },
+    "C": {
+      "init_context_buffers_ms": 49.914550000000006,
+      "prefill_to_logits_ms": 343.0029,
+      "controller_s": 2.2185
+    },
+    "D": {
+      "init_context_buffers_ms": 50.6002,
+      "prefill_to_logits_ms": 336.2181,
+      "controller_s": 2.206
+    }
+  }
+}
