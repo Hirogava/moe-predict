@@ -1,0 +1,6 @@
+stage,kind,runs,seconds
+prepS,gen,8,18.189999999999998
+prepS,trace,8,17.784
+prepS,offline,8,16.122
+prepR,gen,12,27.167
+prepR,trace,12,26.996

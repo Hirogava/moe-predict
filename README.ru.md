@@ -12,21 +12,22 @@
 
 ## Ход исследования
 
-**[E0-03 · Кто должен управлять предзагрузкой экспертов?](research/experiments/E0/E0-03/README.ru.md)**
+**[E0-03.1 · Может ли управление на GPU догнать CPU?](research/experiments/E0/E0-03.1/README.ru.md)**
 
-CPU и GPU выбрали одни и те же 76 420 ранних передач. На RTX 3060 предзагрузка сэкономила **1,760 мс за шаг** при управлении на CPU и **−0,001 мс** в графе GPU относительно своих вариантов без предзагрузки. На 12 запросах CPU с предзагрузкой сократил время шага на **10,41%** относительно штатного кэша в графе.
+Проверили готовые слоты, объединение ядер, перенос ожидания и гибридный способ передачи. На **12 новых запросах** вариант GPU с объединённым ядром всё ещё требовал **на 10,26% больше времени**, чем управление на CPU. Предзагрузка на CPU сократила время шага на **8,19%** относительно штатного кэша в графе и выиграла на каждом запросе. Во всех режимах экспертов вычисляла видеокарта.
 
 Маршруты следующего слоя записаны заранее. OLMoE Q4_K_M помещается на RTX 3060. Кэш ограничен до 1 024 МиБ для проверки переносов. Время и ошибки живого прогноза ещё предстоит измерить.
 
-![Время шага и экономия при одинаковых передачах](research/experiments/E0/E0-03/figures/comparison.ru.png)
+![Время шага и разница относительно CPU на каждом запросе](research/experiments/E0/E0-03.1/figures/final.ru.png)
 
-[Методика](research/experiments/E0/E0-03/methodology.ru.md) · [Результаты](research/experiments/E0/E0-03/results.ru.md) · [Журнал](research/experiments/E0/E0-03/journal.ru.md) · [Пересчёт без GPU](research/experiments/E0/E0-03/reproduction/README.ru.md) · [Исследовательский релиз](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.3)
+[Методика](research/experiments/E0/E0-03.1/methodology.ru.md) · [Результаты](research/experiments/E0/E0-03.1/results.ru.md) · [Журнал](research/experiments/E0/E0-03.1/journal.ru.md) · [Пересчёт без GPU](research/experiments/E0/E0-03.1/reproduction/README.ru.md) · [Исследовательский релиз](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.3.1)
 
 | [Опыты этапа E0](research/experiments/E0/README.ru.md) | Статус |
 | --- | --- |
 | [E0-01](research/experiments/E0/E0-01/README.ru.md) · Точная подсказка и резервный буфер | Завершён |
 | [E0-02](research/experiments/E0/E0-02/README.ru.md) · Прямая запись в защищённый слот GPU | Завершён |
 | [E0-03](research/experiments/E0/E0-03/README.ru.md) · Управление на CPU и в графе GPU | Завершён |
+| [E0-03.1](research/experiments/E0/E0-03.1/README.ru.md) · Шесть тестов планирования, синхронизации и передачи весов | Завершён |
 | E0-04 · Глубина, число кандидатов и размер кэша | В плане |
 
 ## Два ограничения памяти

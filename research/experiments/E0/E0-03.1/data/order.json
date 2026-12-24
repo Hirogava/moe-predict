@@ -1,0 +1,26 @@
+{
+  "T2": {
+    "in_schedule_order": 48,
+    "match_reference": 48,
+    "excluded": []
+  },
+  "T134": {
+    "in_schedule_order": 96,
+    "match_reference": 96,
+    "excluded": []
+  },
+  "T5": {
+    "in_schedule_order": 48,
+    "match_reference": 48,
+    "excluded": [
+      "T5-034",
+      "T5-035",
+      "T5-036"
+    ]
+  },
+  "T6": {
+    "in_schedule_order": 192,
+    "match_reference": 192,
+    "excluded": []
+  }
+}

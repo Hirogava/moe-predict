@@ -9,6 +9,7 @@ Before training a predictor, we replay the real router's decisions. This tells u
 | [E0-01](E0-01/README.md) | Can a one-layer hint hide the transfer through a staging buffer? | [research-e0.1](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.1) | Complete |
 | [E0-02](E0-02/README.md) | Can we safely write directly to the destination slot? | [research-e0.2](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.2) | Complete |
 | [E0-03](E0-03/README.md) | Who should schedule an expert transfer? | [research-e0.3](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.3) | Complete |
+| [E0-03.1](E0-03.1/README.md) | Can GPU scheduling close the gap? | [research-e0.3.1](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.3.1) | Complete |
 | E0-04 | Where do lookahead, candidate count and cache size help? | `research-e0.4` | Planned |
 
 **First finding.** All 81,484 early copies in the primary series were ready at the next lookup. Mean paired step time fell by 0.62% against the host control, with an interval spanning zero. Stock in-graph caching was faster on all 12 prompts. [Read the evidence](E0-01/results.md) or [recompute the figures](E0-01/reproduction/README.md).
@@ -16,6 +17,8 @@ Before training a predictor, we replay the real router's decisions. This tells u
 **Second finding.** With exact hints, direct placement cut step time by 15.03% versus guarded staging and 8.09% versus tuned in-graph lookup. [Read the evidence](E0-02/results.md) or [recompute the estimates](E0-02/reproduction/README.md).
 
 **[E0-03](E0-03/results.md)**. Identical prefetch decisions produced different savings. The GPU path saved 1.761 ms less per step than the host path relative to their own controls.
+
+**[E0-03.1](E0-03.1/results.md)**. Precomputed placements did not close the gap. A hybrid beat the graph control with capture off but still trailed host prefetch. The fused GPU scheduler took 10.26% more time than the host on 12 held-out prompts.
 
 ## What comes next
 

@@ -12,21 +12,22 @@ This project studies that trade-off on a single consumer GPU, one sequence at a 
 
 ## Research progress
 
-**[E0-03 · Who should schedule an expert transfer?](research/experiments/E0/E0-03/README.md)**
+**[E0-03.1 · Can GPU scheduling close the gap?](research/experiments/E0/E0-03.1/README.md)**
 
-The CPU and GPU schedulers chose the same 76,420 early transfers. On an RTX 3060, prefetch saved **1.760 ms per step** with host scheduling and **−0.001 ms** inside the GPU graph, each against its own on-demand control. Host prefetch cut time by **10.41%** vs the stock in-graph cache across 12 prompts.
+We tried known slots, kernel fusion, later waits and a hybrid transfer path. On **12 held-out prompts** the fused GPU scheduler still took **10.26% more time** than host scheduling. Host prefetch reduced decode step time by **8.19%** vs the stock in-graph cache and won on every prompt. The GPU computed the experts in all paths.
 
 We recorded exact next-layer routes in advance. OLMoE Q4_K_M fits on the RTX 3060. A 1,024 MiB cache cap forces transfers. Live prediction costs and errors remain open questions.
 
-![Step times and savings for the same transfers](research/experiments/E0/E0-03/figures/comparison.png)
+![Step time and per-prompt gap vs host scheduling](research/experiments/E0/E0-03.1/figures/final.png)
 
-[Methods](research/experiments/E0/E0-03/methodology.md) · [Results](research/experiments/E0/E0-03/results.md) · [Lab notes](research/experiments/E0/E0-03/journal.md) · [Recompute without a GPU](research/experiments/E0/E0-03/reproduction/README.md) · [Research release](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.3)
+[Methods](research/experiments/E0/E0-03.1/methodology.md) · [Results](research/experiments/E0/E0-03.1/results.md) · [Lab notes](research/experiments/E0/E0-03.1/journal.md) · [Recompute without a GPU](research/experiments/E0/E0-03.1/reproduction/README.md) · [Research release](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.3.1)
 
 | [E0 studies](research/experiments/E0/README.md) | Status |
 | --- | --- |
 | [E0-01](research/experiments/E0/E0-01/README.md) · One-layer oracle and staging buffer | Complete |
 | [E0-02](research/experiments/E0/E0-02/README.md) · Direct placement in a protected GPU slot | Complete |
 | [E0-03](research/experiments/E0/E0-03/README.md) · Host scheduling vs GPU graph scheduling | Complete |
+| [E0-03.1](research/experiments/E0/E0-03.1/README.md) · Six tests of planning, synchronization and transfers | Complete |
 | E0-04 · Lookahead, candidate count and cache size | Planned |
 
 ## Two memory limits

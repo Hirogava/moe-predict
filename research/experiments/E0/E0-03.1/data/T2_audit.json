@@ -1,0 +1,52 @@
+{
+  "accepted": 48,
+  "blocks": 16,
+  "fault_blocks": [
+    1,
+    2,
+    5,
+    6,
+    10,
+    11
+  ],
+  "remaining_blocks": 10,
+  "remaining_prompts": 7,
+  "samples": 21,
+  "hardware": {
+    "degC": [
+      49.12,
+      60.72
+    ],
+    "smMHz": [
+      1897.0,
+      1920.0
+    ],
+    "memMHz": [
+      7301.0,
+      7501.0
+    ],
+    "gen": [
+      4.0,
+      4.0
+    ],
+    "width": [
+      16.0,
+      16.0
+    ],
+    "freeMiB": [
+      9588.0,
+      11305.0
+    ],
+    "powerW": [
+      75.57,
+      96.81
+    ],
+    "gpuPct": [
+      1.0,
+      98.0
+    ]
+  },
+  "log_hash": "98209d7fed43b7a13eeec0c6f232c013f0f38658261ece8514030ad49d111879",
+  "graph_runs": 32,
+  "graphs_disabled": false
+}

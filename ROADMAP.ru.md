@@ -6,7 +6,9 @@
 
 ## Исследовательские релизы
 
-[Этап E0](research/experiments/E0/README.ru.md) · [research-e0.1](research/experiments/E0/E0-01/README.ru.md) · [research-e0.2](research/experiments/E0/E0-02/README.ru.md) · [research-e0.3](research/experiments/E0/E0-03/README.ru.md)
+[Этап E0](research/experiments/E0/README.ru.md) · [research-e0.1](research/experiments/E0/E0-01/README.ru.md) · [research-e0.2](research/experiments/E0/E0-02/README.ru.md) · [research-e0.3](research/experiments/E0/E0-03/README.ru.md) · [research-e0.3.1](research/experiments/E0/E0-03.1/README.ru.md)
+
+Следующий плановый опыт `research-e0.4` проверит глубину, число кандидатов и размер кэша. Итоговый отчёт этапа получит тег `research-e0`.
 
 Следующий плановый опыт `research-e0.4` проверит глубину, число кандидатов и размер кэша. Итоговый отчёт этапа получит тег `research-e0`.
 
