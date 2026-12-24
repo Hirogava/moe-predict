@@ -1,0 +1,82 @@
+{
+  "accepted": 240,
+  "active_tags": [
+    "main1"
+  ],
+  "blocks": 48,
+  "fault_blocks": [
+    1,
+    2,
+    3,
+    8,
+    28
+  ],
+  "faults": 159,
+  "affected": 7,
+  "sensitivity_blocks": 43,
+  "sensitivity_prompts": 12,
+  "hardware": {
+    "main1": {
+      "degC": [
+        46.5,
+        54.38
+      ],
+      "smMHz": [
+        292.0,
+        1927.0
+      ],
+      "memMHz": [
+        5001.0,
+        7301.0
+      ],
+      "gen": [
+        4.0,
+        4.0
+      ],
+      "width": [
+        16.0,
+        16.0
+      ],
+      "freeMiB": [
+        9555.0,
+        11354.0
+      ],
+      "powerW": [
+        25.45,
+        99.46
+      ],
+      "gpuPct": [
+        2.0,
+        99.0
+      ],
+      "samples": 103
+    }
+  },
+  "trace_seconds": 26.826,
+  "lengths": [
+    36,
+    38,
+    40,
+    42,
+    43,
+    72,
+    79,
+    81,
+    87,
+    95
+  ],
+  "hashes_per_prompt": {
+    "N01": 1,
+    "N02": 1,
+    "N03": 1,
+    "N04": 1,
+    "N05": 1,
+    "N06": 1,
+    "N07": 1,
+    "N08": 1,
+    "N09": 1,
+    "N10": 1,
+    "N11": 1,
+    "N12": 1
+  }
+}

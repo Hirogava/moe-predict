@@ -12,18 +12,20 @@ This project studies that trade-off on a single consumer GPU, one sequence at a 
 
 ## Research progress
 
-**[E0-01 · Every early copy arrived on time. Did decoding get faster?](research/experiments/E0/E0-01/README.md)**
+**[E0-02 · What changes when an expert lands directly in its GPU cache slot?](research/experiments/E0/E0-02/README.md)**
 
-On an RTX 3060, all 81,484 prefetched experts were ready at lookup. With recorded routing hints, mean paired step time fell by **0.62%** against the host control (95% interval −0.32% to +1.52%). It was **6.95% longer** than with stock in-graph caching. The model fit in VRAM. We capped the expert pool at 1,024 MiB to study transfers.
+On an RTX 3060, direct placement reduced decode step time by **15.03%** versus staging with the same slot selection and guard. Against tuned in-graph caching in llama.cpp the reduction was **8.09%**. We measured 30,720 steps in 240 runs on 12 prompts.
 
-![Step times and time reduction across 12 prompts](research/experiments/E0/E0-01/figures/decode.png)
+We recorded the next layer's routing decisions in advance. OLMoE Q4_K_M fits on the card. We capped the expert pool at 1,024 MiB to study transfers. The cost and errors of live prediction remain open questions.
 
-[Methods](research/experiments/E0/E0-01/methodology.md) · [Results and CUDA timeline](research/experiments/E0/E0-01/results.md) · [Recompute without a GPU](research/experiments/E0/E0-01/reproduction/README.md) · [Research release](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.1)
+![Step times for five paths and savings on 12 prompts](research/experiments/E0/E0-02/figures/comparison.png)
+
+[Methods](research/experiments/E0/E0-02/methodology.md) · [Results](research/experiments/E0/E0-02/results.md) · [Recompute without a GPU](research/experiments/E0/E0-02/reproduction/README.md) · [Research release](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.2)
 
 | [E0 studies](research/experiments/E0/README.md) | Status |
 | --- | --- |
-| E0-01 · One-layer oracle and staging buffer | Complete |
-| E0-02 · Direct placement in a protected GPU slot | Planned |
+| [E0-01](research/experiments/E0/E0-01/README.md) · One-layer oracle and staging buffer | Complete |
+| [E0-02](research/experiments/E0/E0-02/README.md) · Direct placement in a protected GPU slot | Complete |
 | E0-03 · Scheduling inside the GPU graph | Planned |
 | E0-04 · Lookahead, candidate count and cache size | Planned |
 
@@ -34,7 +36,7 @@ On an RTX 3060, all 81,484 prefetched experts were ready at lookup. With recorde
 | **RAM → VRAM** · Host memory holds the remaining weights | Can we overlap copies with computation after paying for prediction, extra traffic and smaller caches? |
 | **SSD → RAM → VRAM** · Even combined memory falls short | Does starting the disk read earlier help when the GPU transfer can already be scheduled separately? |
 
-The first study ran on **Windows with an NVIDIA RTX 3060 (12 GiB VRAM)**. Linux support is planned. The research harness is experimental. An installable runtime is still in development.
+Both studies ran on **Windows with an NVIDIA RTX 3060 (12 GiB VRAM)**. Linux support is planned. The research harness is experimental. An installable runtime is still in development.
 
 ## What the evidence says
 

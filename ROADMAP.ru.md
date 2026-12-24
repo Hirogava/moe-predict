@@ -6,7 +6,7 @@
 
 ## Исследовательские релизы
 
-[Этап E0](research/experiments/E0/README.ru.md) включает четыре опыта и допускает дополнительные проверки. Первый релиз [research-e0.1](research/experiments/E0/E0-01/README.ru.md) содержит результаты и код стенда. Для оставшихся опытов запланированы теги `research-e0.2`, `research-e0.3`, `research-e0.4`. Сводный отчёт получит тег `research-e0`.
+[Этап E0](research/experiments/E0/README.ru.md) включает четыре опыта и допускает дополнительные проверки. Опубликованы [research-e0.1](research/experiments/E0/E0-01/README.ru.md) о переносе через буфер и [research-e0.2](research/experiments/E0/E0-02/README.ru.md) о прямой записи. Дальше запланированы `research-e0.3` и `research-e0.4`. Сводный отчёт получит тег `research-e0`.
 
 ## План версий программы
 
