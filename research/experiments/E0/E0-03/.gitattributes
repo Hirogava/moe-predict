@@ -1,0 +1,4 @@
+data/** -text
+reproduction/src/*.cmd text eol=crlf
+reproduction/src/*.py text eol=lf
+figures/*.png binary

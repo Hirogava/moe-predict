@@ -6,7 +6,9 @@ The milestones describe intended deliverables. Version ranges are provisional. A
 
 ## Research releases
 
-[Stage E0](research/experiments/E0/README.md) has four studies with room for follow-ups. [research-e0.1](research/experiments/E0/E0-01/README.md) covers staging and [research-e0.2](research/experiments/E0/E0-02/README.md) covers direct placement. Planned tags are `research-e0.3` and `research-e0.4`, followed by the synthesis `research-e0`.
+[Stage E0](research/experiments/E0/README.md) · [research-e0.1](research/experiments/E0/E0-01/README.md) · [research-e0.2](research/experiments/E0/E0-02/README.md) · [research-e0.3](research/experiments/E0/E0-03/README.md)
+
+The next planned study, `research-e0.4`, will vary lookahead, candidate count and cache size. The stage report will use `research-e0`.
 
 ## Software milestones
 

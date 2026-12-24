@@ -34,3 +34,5 @@ One early disk read does not commit the system to a GPU copy. An expert may be r
 - **moe-research** owns trace analysis, study protocols and aggregate results. Routing traces for prediction studies and hardware reports for calibration have different purposes and privacy constraints. A benchmark report should contain no prompt text or raw per-token routes.
 
 The [E0-01 harness](../research/experiments/E0/E0-01/methodology.md) uses [llama.cpp](https://github.com/ggml-org/llama.cpp/tree/50f577f42b3af918376c551880d189300f94dacb) to record routes, misses and CUDA events. In [E0-02](../research/experiments/E0/E0-02/methodology.md), a copy of the cache state selects a slot in advance. The guard blocks writes to active slots. Divergence from the exact route stops the experiment.
+
+[E0-03](../research/experiments/E0/E0-03/methodology.md). Both schedulers use the same guard. The host queues asynchronous copies. The GPU graph issues kernel reads on a separate stream. Both keep expert computation on the GPU.

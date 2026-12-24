@@ -1,0 +1,86 @@
+{
+  "choose_H_if_correct": false,
+  "accepted": 240,
+  "active_tags": [
+    "main1"
+  ],
+  "blocks": 48,
+  "fault_blocks": [
+    3,
+    5,
+    6,
+    7,
+    18,
+    28
+  ],
+  "faults": 95,
+  "affected": 8,
+  "sensitivity_blocks": 42,
+  "sensitivity_prompts": 12,
+  "hardware": {
+    "main1": {
+      "degC": [
+        45.75,
+        52.81
+      ],
+      "smMHz": [
+        210.0,
+        1927.0
+      ],
+      "memMHz": [
+        405.0,
+        7301.0
+      ],
+      "gen": [
+        1.0,
+        4.0
+      ],
+      "width": [
+        16.0,
+        16.0
+      ],
+      "freeMiB": [
+        9455.0,
+        11269.0
+      ],
+      "powerW": [
+        15.0,
+        95.52
+      ],
+      "gpuPct": [
+        4.0,
+        99.0
+      ],
+      "samples": 104
+    }
+  },
+  "trace_seconds": 26.904,
+  "lengths": [
+    38,
+    39,
+    40,
+    43,
+    45,
+    46,
+    82,
+    85,
+    89,
+    91,
+    92,
+    99
+  ],
+  "hashes_per_prompt": {
+    "P01": 1,
+    "P02": 1,
+    "P03": 1,
+    "P04": 1,
+    "P05": 1,
+    "P06": 1,
+    "P07": 1,
+    "P08": 1,
+    "P09": 1,
+    "P10": 1,
+    "P11": 1,
+    "P12": 1
+  }
+}
