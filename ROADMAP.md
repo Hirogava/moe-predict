@@ -8,7 +8,9 @@ The milestones describe intended deliverables. Version ranges are provisional. A
 
 [Stage E0](research/experiments/E0/README.md) · [research-e0.1](research/experiments/E0/E0-01/README.md) · [research-e0.2](research/experiments/E0/E0-02/README.md) · [research-e0.3](research/experiments/E0/E0-03/README.md) · [research-e0.3.1](research/experiments/E0/E0-03.1/README.md) · [research-e0.4](research/experiments/E0/E0-04/README.md)
 
-All planned E0 measurements are complete. The stage report will use `research-e0`.
+[Stage E0 report](research/experiments/E0/report.md) · [research-e0](https://github.com/Hirogava/moe-predict/releases/tag/research-e0)
+
+All planned E0 measurements are complete. Next, measure prediction errors and costs against both the stock cache and exact hints.
 
 ## Software milestones
 

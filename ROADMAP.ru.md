@@ -8,7 +8,9 @@
 
 [Этап E0](research/experiments/E0/README.ru.md) · [research-e0.1](research/experiments/E0/E0-01/README.ru.md) · [research-e0.2](research/experiments/E0/E0-02/README.ru.md) · [research-e0.3](research/experiments/E0/E0-03/README.ru.md) · [research-e0.3.1](research/experiments/E0/E0-03.1/README.ru.md) · [research-e0.4](research/experiments/E0/E0-04/README.ru.md)
 
-Плановые замеры E0 завершены. Итоговый отчёт этапа получит тег `research-e0`.
+[Итоги этапа E0](research/experiments/E0/report.ru.md) · [research-e0](https://github.com/Hirogava/moe-predict/releases/tag/research-e0)
+
+Плановые замеры E0 завершены. Далее предстоит учесть ошибки и стоимость прогноза в сравнении со штатным кэшем и точными подсказками.
 
 ## План версий программы
 

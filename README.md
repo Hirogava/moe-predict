@@ -12,15 +12,15 @@ This project studies that trade-off on a single consumer GPU, one sequence at a 
 
 ## Research progress
 
-**[E0-04 · A second expert or an extra layer?](research/experiments/E0/E0-04/README.md)**
+**[Stage E0 · When does early loading pay off?](research/experiments/E0/report.md)**
 
-We tested four prefetch settings at four cache budgets. On six new prompts at 1,024 MiB, fetching up to two experts for the next layer reduced paired decode step time by **7.79% vs one candidate** and **16.78% vs tuned stock caching**. The host scheduled transfers and the GPU ran the experts.
+All 81,484 early transfers arrived on time in our first study, yet decoding was slower than stock. Five studies and **1,712 cache-limited runs** later, the host schedules up to two experts directly into protected GPU slots for the next layer.
 
-![Held-out comparison](research/experiments/E0/E0-04/figures/validation.png)
+![Step time savings by study versus stock caching](research/experiments/E0/figures/effects.png)
 
-OLMoE Q4_K_M fits on the RTX 3060. We capped the expert cache and supplied exact routing hints. The cost and errors of live prediction remain unmeasured.
+In the final test on six held-out prompts, the selected path reduced paired step time by **16.78% vs tuned stock caching** and **7.79% vs one candidate** at a 1,024 MiB expert cache budget. OLMoE Q4_K_M fits on the RTX 3060. We forced transfers with a cache cap and supplied exact routing hints. Live prediction costs and errors remain unmeasured.
 
-[Methods](research/experiments/E0/E0-04/methodology.md) · [Results](research/experiments/E0/E0-04/results.md) · [Lab notes](research/experiments/E0/E0-04/journal.md) · [Recompute without a GPU](research/experiments/E0/E0-04/reproduction/README.md) · [research-e0.4](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.4)
+[Stage report](research/experiments/E0/report.md) · [Data](research/experiments/E0/comparisons.csv) · [Latest experiment](research/experiments/E0/E0-04/results.md) · [Recompute without a GPU](research/experiments/E0/E0-04/reproduction/README.md) · [research-e0](https://github.com/Hirogava/moe-predict/releases/tag/research-e0)
 
 | [E0 studies](research/experiments/E0/README.md) | Status |
 | --- | --- |

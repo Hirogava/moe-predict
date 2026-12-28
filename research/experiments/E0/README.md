@@ -2,6 +2,10 @@
 
 [На русском](README.ru.md) · [Home](../../../README.md) · [Research questions](../../questions.md)
 
+**[Read the stage report](report.md)** · [research-e0](https://github.com/Hirogava/moe-predict/releases/tag/research-e0) · [CSV](comparisons.csv)
+
+![Paired savings by study](figures/effects.png)
+
 Before training a predictor, we replay the real router's decisions. This tells us how much time a particular transfer policy could save if it knew which experts would be needed. The model still runs its own router. The cost of learning a prediction remains an open question.
 
 | Study | Question | Research tag | Status |
@@ -24,4 +28,4 @@ Before training a predictor, we replay the real router's decisions. This tells u
 
 ## What comes next
 
-Further investigations can start at E0-05. Each will link to the observation that prompted it. The planned `research-e0` synthesis will cover the whole stage. Research tags track evidence separately from software versions such as `v0.1.0`.
+Further investigations can start at E0-05. Each will link to the observation that prompted it. Research tags track evidence separately from software versions such as `v0.1.0`.

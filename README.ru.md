@@ -12,15 +12,15 @@
 
 ## Ход исследования
 
-**[E0-04 · Второй эксперт или дополнительный слой?](research/experiments/E0/E0-04/README.ru.md)**
+**[Итоги E0 · Когда предзагрузка ускоряет генерацию?](research/experiments/E0/report.ru.md)**
 
-Проверили четыре настройки при четырёх бюджетах кэша. На шести новых запросах при 1 024 МиБ предзагрузка до двух экспертов следующего слоя сократила время шага **на 7,79% к одному кандидату** и **на 16,78% к настроенному штатному кэшу**. CPU планировал передачи, GPU вычислял экспертов.
+В первом опыте все 81 484 ранние передачи завершились вовремя, но генерация замедлилась относительно штатного режима. После пяти опытов и **1 712 запусков с ограниченным кэшем** мы выбрали прямую запись до двух экспертов следующего слоя в защищённые слоты GPU под управлением CPU.
 
-![Проверка на новых запросах](research/experiments/E0/E0-04/figures/validation.ru.png)
+![Экономия времени шага относительно штатного кэша в каждом опыте](research/experiments/E0/figures/effects.ru.png)
 
-OLMoE Q4_K_M помещается на RTX 3060. Мы ограничили кэш экспертов и использовали точные подсказки. Время и ошибки реального прогноза ещё предстоит измерить.
+В последней проверке на шести новых запросах при бюджете кэша 1 024 МиБ время шага сократилось **на 16,78% к настроенному штатному режиму** и **на 7,79% к одному кандидату**. OLMoE Q4_K_M помещается на RTX 3060. Мы вызвали передачи ограничением кэша и использовали точные подсказки. Время и ошибки реального прогноза ещё предстоит измерить.
 
-[Методика](research/experiments/E0/E0-04/methodology.ru.md) · [Результаты](research/experiments/E0/E0-04/results.ru.md) · [Журнал](research/experiments/E0/E0-04/journal.ru.md) · [Пересчёт без GPU](research/experiments/E0/E0-04/reproduction/README.ru.md) · [research-e0.4](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.4)
+[Итоговый отчёт](research/experiments/E0/report.ru.md) · [Данные](research/experiments/E0/comparisons.csv) · [Последний опыт](research/experiments/E0/E0-04/results.ru.md) · [Пересчёт без GPU](research/experiments/E0/E0-04/reproduction/README.ru.md) · [research-e0](https://github.com/Hirogava/moe-predict/releases/tag/research-e0)
 
 | [Опыты этапа E0](research/experiments/E0/README.ru.md) | Статус |
 | --- | --- |
