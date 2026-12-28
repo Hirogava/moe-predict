@@ -38,3 +38,5 @@ The [E0-01 harness](../research/experiments/E0/E0-01/methodology.md) uses [llama
 [E0-03](../research/experiments/E0/E0-03/methodology.md). Both schedulers use the same guard. The host queues asynchronous copies. The GPU graph issues kernel reads on a separate stream. Both keep expert computation on the GPU.
 
 [E0-03.1](../research/experiments/E0/E0-03.1/methodology.md). The follow-up tested precomputed placement, planning without copies, kernel fusion, a later wait and a GPU-to-host dispatch queue. Host scheduling with protected direct placement remains the reference for the parameter study.
+
+[E0-04](../research/experiments/E0/E0-04/methodology.md). With exact hints, the host now considers up to two misses at the next layer. The guard checks each target independently. The selected policy is an experimental reference for testing live prediction.

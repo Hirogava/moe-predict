@@ -10,7 +10,7 @@ Before training a predictor, we replay the real router's decisions. This tells u
 | [E0-02](E0-02/README.md) | Can we safely write directly to the destination slot? | [research-e0.2](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.2) | Complete |
 | [E0-03](E0-03/README.md) | Who should schedule an expert transfer? | [research-e0.3](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.3) | Complete |
 | [E0-03.1](E0-03.1/README.md) | Can GPU scheduling close the gap? | [research-e0.3.1](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.3.1) | Complete |
-| E0-04 | Where do lookahead, candidate count and cache size help? | `research-e0.4` | Planned |
+| [E0-04](E0-04/README.md) | Where do lookahead, candidate count and cache size help? | [research-e0.4](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.4) | Complete |
 
 **First finding.** All 81,484 early copies in the primary series were ready at the next lookup. Mean paired step time fell by 0.62% against the host control, with an interval spanning zero. Stock in-graph caching was faster on all 12 prompts. [Read the evidence](E0-01/results.md) or [recompute the figures](E0-01/reproduction/README.md).
 
@@ -20,8 +20,8 @@ Before training a predictor, we replay the real router's decisions. This tells u
 
 **[E0-03.1](E0-03.1/results.md)**. Precomputed placements did not close the gap. A hybrid beat the graph control with capture off but still trailed host prefetch. The fused GPU scheduler took 10.26% more time than the host on 12 held-out prompts.
 
-## What comes next
+**[E0-04](E0-04/results.md)**. A second candidate at a one-layer horizon saved 7.79% vs one candidate and 16.78% vs stock on six held-out prompts at 1,024 MiB.
 
-- **E0-04.** Vary depth, number of experts and cache budget. Include budgets where the reserve displaces a slot. Test the chosen settings on held-out prompts.
+## What comes next
 
 Further investigations can start at E0-05. Each will link to the observation that prompted it. The planned `research-e0` synthesis will cover the whole stage. Research tags track evidence separately from software versions such as `v0.1.0`.

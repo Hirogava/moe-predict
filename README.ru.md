@@ -12,15 +12,15 @@
 
 ## Ход исследования
 
-**[E0-03.1 · Может ли управление на GPU догнать CPU?](research/experiments/E0/E0-03.1/README.ru.md)**
+**[E0-04 · Второй эксперт или дополнительный слой?](research/experiments/E0/E0-04/README.ru.md)**
 
-Проверили готовые слоты, объединение ядер, перенос ожидания и гибридный способ передачи. На **12 новых запросах** вариант GPU с объединённым ядром всё ещё требовал **на 10,26% больше времени**, чем управление на CPU. Предзагрузка на CPU сократила время шага на **8,19%** относительно штатного кэша в графе и выиграла на каждом запросе. Во всех режимах экспертов вычисляла видеокарта.
+Проверили четыре настройки при четырёх бюджетах кэша. На шести новых запросах при 1 024 МиБ предзагрузка до двух экспертов следующего слоя сократила время шага **на 7,79% к одному кандидату** и **на 16,78% к настроенному штатному кэшу**. CPU планировал передачи, GPU вычислял экспертов.
 
-Маршруты следующего слоя записаны заранее. OLMoE Q4_K_M помещается на RTX 3060. Кэш ограничен до 1 024 МиБ для проверки переносов. Время и ошибки живого прогноза ещё предстоит измерить.
+![Проверка на новых запросах](research/experiments/E0/E0-04/figures/validation.ru.png)
 
-![Время шага и разница относительно CPU на каждом запросе](research/experiments/E0/E0-03.1/figures/final.ru.png)
+OLMoE Q4_K_M помещается на RTX 3060. Мы ограничили кэш экспертов и использовали точные подсказки. Время и ошибки реального прогноза ещё предстоит измерить.
 
-[Методика](research/experiments/E0/E0-03.1/methodology.ru.md) · [Результаты](research/experiments/E0/E0-03.1/results.ru.md) · [Журнал](research/experiments/E0/E0-03.1/journal.ru.md) · [Пересчёт без GPU](research/experiments/E0/E0-03.1/reproduction/README.ru.md) · [Исследовательский релиз](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.3.1)
+[Методика](research/experiments/E0/E0-04/methodology.ru.md) · [Результаты](research/experiments/E0/E0-04/results.ru.md) · [Журнал](research/experiments/E0/E0-04/journal.ru.md) · [Пересчёт без GPU](research/experiments/E0/E0-04/reproduction/README.ru.md) · [research-e0.4](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.4)
 
 | [Опыты этапа E0](research/experiments/E0/README.ru.md) | Статус |
 | --- | --- |
@@ -28,7 +28,7 @@
 | [E0-02](research/experiments/E0/E0-02/README.ru.md) · Прямая запись в защищённый слот GPU | Завершён |
 | [E0-03](research/experiments/E0/E0-03/README.ru.md) · Управление на CPU и в графе GPU | Завершён |
 | [E0-03.1](research/experiments/E0/E0-03.1/README.ru.md) · Шесть тестов планирования, синхронизации и передачи весов | Завершён |
-| E0-04 · Глубина, число кандидатов и размер кэша | В плане |
+| [E0-04](research/experiments/E0/E0-04/README.ru.md) · Глубина, число кандидатов и размер кэша | Завершён |
 
 ## Два ограничения памяти
 

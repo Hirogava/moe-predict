@@ -12,15 +12,15 @@ This project studies that trade-off on a single consumer GPU, one sequence at a 
 
 ## Research progress
 
-**[E0-03.1 · Can GPU scheduling close the gap?](research/experiments/E0/E0-03.1/README.md)**
+**[E0-04 · A second expert or an extra layer?](research/experiments/E0/E0-04/README.md)**
 
-We tried known slots, kernel fusion, later waits and a hybrid transfer path. On **12 held-out prompts** the fused GPU scheduler still took **10.26% more time** than host scheduling. Host prefetch reduced decode step time by **8.19%** vs the stock in-graph cache and won on every prompt. The GPU computed the experts in all paths.
+We tested four prefetch settings at four cache budgets. On six new prompts at 1,024 MiB, fetching up to two experts for the next layer reduced paired decode step time by **7.79% vs one candidate** and **16.78% vs tuned stock caching**. The host scheduled transfers and the GPU ran the experts.
 
-We recorded exact next-layer routes in advance. OLMoE Q4_K_M fits on the RTX 3060. A 1,024 MiB cache cap forces transfers. Live prediction costs and errors remain open questions.
+![Held-out comparison](research/experiments/E0/E0-04/figures/validation.png)
 
-![Step time and per-prompt gap vs host scheduling](research/experiments/E0/E0-03.1/figures/final.png)
+OLMoE Q4_K_M fits on the RTX 3060. We capped the expert cache and supplied exact routing hints. The cost and errors of live prediction remain unmeasured.
 
-[Methods](research/experiments/E0/E0-03.1/methodology.md) · [Results](research/experiments/E0/E0-03.1/results.md) · [Lab notes](research/experiments/E0/E0-03.1/journal.md) · [Recompute without a GPU](research/experiments/E0/E0-03.1/reproduction/README.md) · [Research release](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.3.1)
+[Methods](research/experiments/E0/E0-04/methodology.md) · [Results](research/experiments/E0/E0-04/results.md) · [Lab notes](research/experiments/E0/E0-04/journal.md) · [Recompute without a GPU](research/experiments/E0/E0-04/reproduction/README.md) · [research-e0.4](https://github.com/Hirogava/moe-predict/releases/tag/research-e0.4)
 
 | [E0 studies](research/experiments/E0/README.md) | Status |
 | --- | --- |
@@ -28,7 +28,7 @@ We recorded exact next-layer routes in advance. OLMoE Q4_K_M fits on the RTX 306
 | [E0-02](research/experiments/E0/E0-02/README.md) · Direct placement in a protected GPU slot | Complete |
 | [E0-03](research/experiments/E0/E0-03/README.md) · Host scheduling vs GPU graph scheduling | Complete |
 | [E0-03.1](research/experiments/E0/E0-03.1/README.md) · Six tests of planning, synchronization and transfers | Complete |
-| E0-04 · Lookahead, candidate count and cache size | Planned |
+| [E0-04](research/experiments/E0/E0-04/README.md) · Lookahead, candidate count and cache size | Complete |
 
 ## Two memory limits
 

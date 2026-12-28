@@ -1,0 +1,82 @@
+{
+  "processes": {
+    "V": {
+      "hardware": {
+        "degC": [
+          41.31,
+          53.34
+        ],
+        "smMHz": [
+          1777.0,
+          1920.0
+        ],
+        "memMHz": [
+          7301.0,
+          7301.0
+        ],
+        "gen": [
+          4.0,
+          4.0
+        ],
+        "width": [
+          16.0,
+          16.0
+        ],
+        "freeMiB": [
+          9050.0,
+          10376.0
+        ],
+        "powerW": [
+          40.4,
+          106.51
+        ],
+        "gpuPct": [
+          54.0,
+          99.0
+        ]
+      },
+      "samples": 104,
+      "sha": "ea8455b236ce8b13279ff457e0ecfbd094a8db93425fc60ff86c3b6026961074",
+      "accepted": 240,
+      "observed": 240
+    }
+  },
+  "min_ram": 3.926,
+  "max_ws": 4.445476531982422,
+  "max_gpu_delta": 2089.0,
+  "accepted": 240,
+  "blocks": 48,
+  "steps": 30720,
+  "faults": {
+    "768": {
+      "omit": [
+        26
+      ],
+      "remaining_blocks": 11,
+      "remaining_prompts": 6
+    },
+    "1024": {
+      "omit": [
+        45
+      ],
+      "remaining_blocks": 11,
+      "remaining_prompts": 6
+    },
+    "1025": {
+      "omit": [
+        3
+      ],
+      "remaining_blocks": 11,
+      "remaining_prompts": 6
+    },
+    "1536": {
+      "omit": [
+        1,
+        4,
+        43
+      ],
+      "remaining_blocks": 9,
+      "remaining_prompts": 6
+    }
+  }
+}
